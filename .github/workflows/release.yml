@@ -51,11 +51,6 @@ jobs:
     strategy:
       matrix:
         include:
-          - os: macos-14
-            target: aarch64-apple-darwin
-            artifact: temper-aarch64-apple-darwin
-            binary: temper
-            archive: temper-aarch64-apple-darwin.tar.gz
           - os: ubuntu-latest
             target: x86_64-unknown-linux-gnu
             artifact: temper-x86_64-unknown-linux-gnu
